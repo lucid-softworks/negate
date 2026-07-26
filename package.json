@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/negate",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Invert a predicate while preserving its argument types.",
   "keywords": [
     "javascript",
